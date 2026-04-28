@@ -202,7 +202,7 @@ export default function RobotSimulator() {
         </div>
         <div className="text-right">
           <p className="text-white font-bold text-sm">{alumno}</p>
-          <p className="text-slate-500 text-[10px]">Prof. {materia}</p>
+          <p className="text-slate-500 text-[10px]">Prof. Jose Daniel Castro Diaz</p>
         </div>
       </header>
 
