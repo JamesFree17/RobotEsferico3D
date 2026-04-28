@@ -106,7 +106,7 @@ export default function RobotSimulator() {
   // ESTADO PARA LA VENTANA EMERGENTE CUANDO HAY ERROR EN LOS VALORES
   const [modalData, setModalData] = useState({ show: false, message: "" });
 
-  const animationRef = useRef<number>();
+  const animationRef = useRef<number>(0);
 
   const L_PINZA = 8;
   const L1 = 50;
